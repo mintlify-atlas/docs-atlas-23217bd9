@@ -97,6 +97,7 @@
             "pages": [
               "api/cartesian/line",
               "api/cartesian/bar",
+              "api/cartesian/bar-stack",
               "api/cartesian/area",
               "api/cartesian/scatter",
               "api/cartesian/funnel",
