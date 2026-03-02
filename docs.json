@@ -1,122 +1,194 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Recharts",
+  "theme": "palm",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#3B82F6",
+    "light": "#60A5FA",
+    "dark": "#2563EB"
   },
-  "favicon": "/favicon.svg",
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/recharts/recharts"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/recharts/recharts"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get Started",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "introduction",
+              "installation",
+              "quickstart"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Concepts",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "concepts/charts",
+              "concepts/components",
+              "concepts/data-and-layout",
+              "concepts/customization",
+              "concepts/responsive-design"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Guides",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "guides/getting-started",
+              "guides/tooltips-and-legends",
+              "guides/axes-and-grids",
+              "guides/animations",
+              "guides/responsive-containers",
+              "guides/custom-components",
+              "guides/accessibility"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Examples",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "examples/line-chart",
+              "examples/bar-chart",
+              "examples/area-chart",
+              "examples/pie-chart",
+              "examples/composed-chart",
+              "examples/scatter-chart",
+              "examples/radar-chart",
+              "examples/radial-bar-chart",
+              "examples/treemap",
+              "examples/sankey",
+              "examples/sunburst",
+              "examples/funnel-chart"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "API Reference",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Charts",
             "pages": [
-              "api-reference/introduction"
+              "api/charts/line-chart",
+              "api/charts/bar-chart",
+              "api/charts/area-chart",
+              "api/charts/pie-chart",
+              "api/charts/composed-chart",
+              "api/charts/scatter-chart",
+              "api/charts/radar-chart",
+              "api/charts/radial-bar-chart",
+              "api/charts/treemap",
+              "api/charts/sankey",
+              "api/charts/sunburst-chart",
+              "api/charts/funnel-chart"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Cartesian Components",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "api/cartesian/line",
+              "api/cartesian/bar",
+              "api/cartesian/area",
+              "api/cartesian/scatter",
+              "api/cartesian/funnel",
+              "api/cartesian/x-axis",
+              "api/cartesian/y-axis",
+              "api/cartesian/z-axis",
+              "api/cartesian/cartesian-grid",
+              "api/cartesian/cartesian-axis",
+              "api/cartesian/brush",
+              "api/cartesian/reference-line",
+              "api/cartesian/reference-area",
+              "api/cartesian/reference-dot",
+              "api/cartesian/error-bar"
+            ]
+          },
+          {
+            "group": "Polar Components",
+            "pages": [
+              "api/polar/pie",
+              "api/polar/radar",
+              "api/polar/radial-bar",
+              "api/polar/polar-grid",
+              "api/polar/polar-angle-axis",
+              "api/polar/polar-radius-axis"
+            ]
+          },
+          {
+            "group": "General Components",
+            "pages": [
+              "api/components/legend",
+              "api/components/tooltip",
+              "api/components/responsive-container",
+              "api/components/cell",
+              "api/components/label",
+              "api/components/label-list",
+              "api/components/text",
+              "api/components/customized"
+            ]
+          },
+          {
+            "group": "Shapes",
+            "pages": [
+              "api/shapes/rectangle",
+              "api/shapes/sector",
+              "api/shapes/curve",
+              "api/shapes/polygon",
+              "api/shapes/dot",
+              "api/shapes/cross",
+              "api/shapes/symbols",
+              "api/shapes/trapezoid"
+            ]
+          },
+          {
+            "group": "Container & Layout",
+            "pages": [
+              "api/container/surface",
+              "api/container/layer"
+            ]
+          },
+          {
+            "group": "Hooks",
+            "pages": [
+              "api/hooks/overview",
+              "api/hooks/tooltip-hooks",
+              "api/hooks/axis-hooks",
+              "api/hooks/scale-hooks"
+            ]
+          },
+          {
+            "group": "Types & Utilities",
+            "pages": [
+              "api/types/common-types",
+              "api/types/chart-types",
+              "api/utilities/global",
+              "api/utilities/z-index"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Community",
+            "pages": [
+              "resources/contributing",
+              "resources/changelog",
+              "resources/migration-guides"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
